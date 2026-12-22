@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HaatStack — Case Study · Naban Borah</title>
+  <meta name="description"
+    content="HaatStack: an invite-only commerce platform exploring independent seller storefronts, inventory reservations and payment workflows.">
+  <meta name="theme-color" content="#f7f5ef">
+
+  <link rel="canonical"
+    href="https://naban-bora.pages.dev/work/haatstack.html">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/theme-peach.css">
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="/">Naban Borah<span>.</span></a>
+      <div class="navlinks">
+        <a href="/#work">Work</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap" id="main">
+    <section class="case-hero">
+      <a class="back" href="/#work">← Back to selected work</a>
+
+      <div class="eyebrow">Case study 04 / Commerce · Web platform</div>
+      <h1>HaatStack<span class="serif">.</span></h1>
+
+      <p class="lead">
+        An independent seller needs more than a product gallery:
+        a clear path from choosing an item to confirming an order.
+      </p>
+
+      <a class="btn" href="https://haatstack.pages.dev/"
+        target="_blank" rel="noopener noreferrer">
+        Open the platform <span>↗</span>
+      </a>
+
+      <dl class="case-meta">
+        <div>
+          <dt>Project focus</dt>
+          <dd>Seller storefronts, checkout and order workflows</dd>
+        </div>
+        <div>
+          <dt>Deployment</dt>
+          <dd>Cloudflare-hosted web platform</dd>
+        </div>
+        <div>
+          <dt>Current status</dt>
+          <dd>Invite-only beta; broader validation remains necessary</dd>
+        </div>
+      </dl>
+    </section>
+
+    <figure class="case-shot">
+      <a href="/assets/haatstack.jpg"
+        aria-label="View full HaatStack screenshot">
+        <div class="screen-frame">
+          <div class="screen-bar" aria-hidden="true">
+            <i></i><i></i><i></i>
+            <span>haatstack.pages.dev</span>
+          </div>
+          <img src="/assets/haatstack.jpg"
+            alt="HaatStack commerce platform interface."
+            width="1440" height="1000">
+        </div>
+      </a>
+      <figcaption>
+        Interface preview. This screenshot does not establish customer
+        adoption, completed payments or production reliability.
+      </figcaption>
+    </figure>
+
+    <div class="case-body">
+      <section class="case-section">
+        <h2><span>01</span>The problem</h2>
+        <div>
+          <p>
+            Small sellers may handle product questions, availability,
+            payment details and shipping updates across separate messages.
+            That can make an order difficult to follow.
+          </p>
+          <p>
+            HaatStack explores a dedicated storefront where buyers can
+            browse products and sellers can manage a clearer order workflow.
+          </p>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <h2><span>02</span>The platform</h2>
+        <div>
+          <p>
+            The platform brings together product catalogs, variant pricing,
+            inventory reservations, regional shipping rules and invoicing.
+            Registration is currently invite-only.
+          </p>
+
+          <div class="flow">
+            <span>Product catalog</span><b>→</b>
+            <span>Checkout</span><b>→</b>
+            <span>Payment confirmation</span><b>→</b>
+            <span>Order fulfilment</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <h2><span>03</span>Payment confirmation</h2>
+        <div>
+          <h3>A submitted UTR is not proof of payment.</h3>
+          <p>
+            In the direct-UPI flow, buyers submit transaction details.
+            The seller must check receipt before confirming payment.
+            A buyer-entered reference must not automatically mark an
+            order as paid.
+          </p>
+          <p>
+            Optional Razorpay integration provides a separate gateway
+            workflow. Its availability depends on seller configuration
+            and the provider’s requirements.
+          </p>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <h2><span>04</span>Inventory reservations</h2>
+        <div>
+          <p>
+            Checkout uses time-limited inventory reservations intended
+            to reduce competing purchases of limited stock.
+          </p>
+          <p>
+            Reservation expiry, abandoned checkouts, payment delays and
+            simultaneous requests are important test cases. A reservation
+            mechanism alone does not justify claiming that overselling
+            is impossible.
+          </p>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <h2><span>05</span>Limits and next steps</h2>
+        <div>
+          <ul>
+            <li>
+              Validate the complete seller and buyer journeys with
+              external testers.
+            </li>
+            <li>
+              Test inventory conflicts, expired reservations and
+              payment-confirmation failures.
+            </li>
+            <li>
+              Review shipping calculations and invoice details against
+              each seller’s actual requirements.
+            </li>
+            <li>
+              Monitor hosting quotas; free-tier hosting is not a
+              guarantee of permanently zero operating costs.
+            </li>
+          </ul>
+
+          <div class="callout">
+            <p>
+              This case study describes the platform’s workflows, not
+              verified sales, customer adoption or an independent
+              reliability or security assessment.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div class="case-end">
+        <a class="textlink" href="/#work">← All projects</a>
+        <a class="btn" href="/work/krishimitra.html">
+          Next: KrishiMitra <span>→</span>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Naban Borah · Guwahati, Assam</span>
+      <div class="footer-links">
+        <a href="https://github.com/nabanbora973-hash"
+          target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="/resume.html">Résumé</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

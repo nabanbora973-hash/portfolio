@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en" id="top">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>JalNetra — Case Study · Naban Borah</title>
+    <meta
+      name="description"
+      content="An Assam-focused flood-warning prototype exploring the gap between a model prediction and a warning people can act on."
+    />
+    <meta name="theme-color" content="#f7f5ef" />
+    <link
+      rel="canonical"
+      href="https://naban-bora.pages.dev/work/jalnetra.html"
+    />
+    <meta property="og:title" content="JalNetra — Case Study · Naban Borah" />
+    <meta
+      property="og:description"
+      content="An Assam-focused flood-warning prototype exploring the gap between a model prediction and a warning people can act on."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://naban-bora.pages.dev/work/jalnetra.html"
+    />
+    <meta
+      property="og:image"
+      content="https://naban-bora.pages.dev/assets/share.png"
+    />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="stylesheet" href="/assets/theme-peach.css"></head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main navigation">
+        <a class="brand" href="/">Naban Borah<span>.</span></a>
+        <div class="navlinks">
+          <a href="/#work">Work</a><a href="/#about">About</a
+          ><a href="/#contact">Contact ↗</a>
+        </div>
+      </nav>
+    </header>
+    <main id="main" class="wrap">
+      <section class="case-hero">
+        <a class="back" href="/#work">← Back to selected work</a>
+        <div class="eyebrow">
+          Case study 02 / Flood warning · Research prototype
+        </div>
+        <h1>JalNetra<span class="serif">.</span></h1>
+        <p class="lead">
+          A forecast horizon is not the same thing as usable time to act.
+        </p>
+        <a
+          class="btn"
+          href="https://naban-borah123.pages.dev/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Open the app <span>↗</span></a
+        >
+        <dl class="case-meta">
+          <div>
+            <dt>My work</dt>
+            <dd>
+              Dashboard, warning-flow exploration and prototype deployment
+            </dd>
+          </div>
+          <div>
+            <dt>Built with</dt>
+            <dd>JavaScript · SVG · PWA · Cloudflare Pages</dd>
+          </div>
+          <div>
+            <dt>Current status</dt>
+            <dd>Research prototype; not an operational warning service</dd>
+          </div>
+        </dl>
+      </section>
+      <figure class="case-shot">
+        <a
+          href="/assets/jalnetra.jpg"
+          aria-label="View full JalNetra screenshot"
+          ><div class="screen-frame">
+            <div class="screen-bar" aria-hidden="true">
+              <i></i><i></i><i></i><span>naban-borah123.pages.dev</span>
+            </div>
+            <img
+              src="/assets/jalnetra.jpg"
+              width="1440"
+              height="1000"
+              alt="Actual browser capture. The dashboard labels its sensor-to-siren drill as a simulation / test drill."
+              loading="eager"
+            /></div
+        ></a>
+        <figcaption>
+          Actual browser capture. The dashboard labels its sensor-to-siren drill
+          as a simulation / test drill.
+        </figcaption>
+      </figure>
+      <div class="case-body">
+        <section class="case-section">
+          <h2><span>01</span>The problem</h2>
+          <div>
+            <p>
+              A flood-warning system needs more than a model output. Data
+              arrives late, messages take time to travel, and the person
+              receiving a warning still needs to understand what to do.
+            </p>
+            <p>
+              JalNetra explores that whole chain for Assam, from upstream
+              signals to a local warning message.
+            </p>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2><span>02</span>What I built</h2>
+          <div>
+            <p>
+              The prototype includes a sensor-grid drill, a rainfall nowcast
+              workspace, a lead-time calculator and a last-mile message
+              composer. The interface separates simulation from real-world
+              operation.
+            </p>
+            <div class="flow">
+              <span>Embedded / simulated inputs</span><b>→</b
+              ><span>Warning scenario</span><b>→</b><span>Delivery plan</span>
+            </div>
+            <p>
+              JavaScript and SVG keep the dashboard inspectable in the browser.
+              The app is deployed on Cloudflare Pages as a research prototype.
+            </p>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2><span>03</span>The design decision</h2>
+          <div>
+            <h3>Show effective lead time, not just forecast lead time.</h3>
+            <p>
+              The lead-time view subtracts data and delivery delays from the
+              available horizon. It makes a trade-off visible: a longer
+              prediction is not helpful if the information takes too long to
+              reach the recipient.
+            </p>
+            <p>
+              The last-mile view explores how a warning might become an SMS, a
+              panchayat notice or a siren script, with language options for the
+              intended audience.
+            </p>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2><span>04</span>How to read the demo</h2>
+          <div>
+            <p>
+              The on-screen sensor drill is a way to explore a scenario. Its
+              districts, timestamps and alerts should not be mistaken for a
+              connected physical sensor network.
+            </p>
+            <p>
+              A useful review asks whether the assumptions and handoffs are
+              clear, not whether a simulated warning proves real-world
+              predictive accuracy.
+            </p>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2><span>05</span>What it cannot claim</h2>
+          <div>
+            <ul>
+              <li>
+                No operational sensor network, public SMS gateway or siren
+                deployment is established by this demo.
+              </li>
+              <li>
+                Modelled lead time is a scenario result, not a verified
+                evacuation outcome.
+              </li>
+              <li>
+                A real deployment would need validated data, field trials,
+                delivery acknowledgements and coordination with authorities.
+              </li>
+            </ul>
+            <div class="callout">
+              <p>
+                Do not use JalNetra as an emergency alert service. Follow
+                official warnings and local authorities.
+              </p>
+            </div>
+          </div>
+        </section>
+        <div class="case-end">
+          <a class="textlink" href="/#work">← All projects</a
+          ><a class="btn" href="/work/deeptrace.html"
+            >Next: DeepTrace <span>→</span></a
+          >
+        </div>
+      </div>
+    </main>
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div>
+          <div class="eyebrow">Have a small project in mind?</div>
+          <h2>Let’s talk about it.</h2>
+          <p>Open to internships and scoped freelance web projects.</p>
+        </div>
+        <a class="contact-email" href="mailto:nabanbora973@gmail.com"
+          >nabanbora973@gmail.com ↗</a
+        >
+      </div>
+    </section>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Naban Borah · Guwahati, Assam</span>
+        <div class="footer-links">
+          <a
+            href="https://github.com/nabanbora973-hash"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub ↗</a
+          ><a href="/resume.html">Résumé</a><a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

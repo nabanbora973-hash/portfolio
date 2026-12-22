@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html id="top" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Naban Borah — Student Developer, Guwahati</title>
+<meta content="Four web projects, with the problems, decisions and limitations behind them. Naban Borah, first-year CSE student in Guwahati." name="description"/>
+<meta content="#f7f5ef" name="theme-color"/>
+<link href="https://naban-bora.pages.dev/" rel="canonical"/>
+<meta content="Naban Borah — Student Developer, Guwahati" property="og:title"/>
+<meta content="Four web projects, with the problems, decisions and limitations behind them. Naban Borah, first-year CSE student in Guwahati." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://naban-bora.pages.dev/" property="og:url"/>
+<meta content="https://naban-bora.pages.dev/assets/share.png" property="og:image"/>
+<link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/assets/site.css" rel="stylesheet"/>
+<link href="/assets/original-hero.css" rel="stylesheet"/><link href="/assets/theme-peach.css" rel="stylesheet"/><link href="/assets/workbench.css" rel="stylesheet"/></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="original-hero"><div class="stage">
+<canvas aria-hidden="true" id="dust"></canvas>
+<header class="nav">
+<a class="mark" href="#top">Naban Borah</a>
+<nav aria-label="Sections">
+<a href="#work">Work</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<div class="hero" id="original-top">
+<p class="kicker depth" data-depth="5">Full Stack Developer</p>
+<h1 class="depth" data-depth="14">Building things<br/><em>that actually run.</em></h1>
+<p class="lede depth" data-depth="22">
+      B.tech computer science student at Royal Global University,Guwahati;
+      I learn by shipping — from the button a farmer taps to the server
+      that feeds it live government data.
+    </p>
+</div>
+<div class="hero-links" style="padding-inline:var(--pad)">
+<a href="https://raspy-dust-3258.nabanbora973.workers.dev" rel="noopener" target="_blank">
+      KrishiMitra — live app <span>↗</span>
+</a>
+<a href="https://naban-borah123.pages.dev/" rel="noopener" target="_blank">
+      JalNetra — flood early warning <span>↗</span>
+</a>
+<a href="https://deeptrace-gc0j.onrender.com" rel="noopener" target="_blank">
+      DeepTrace — deepfake forensics <span>↗</span>
+</a>
+<a href="https://haatstack.pages.dev" rel="noopener" target="_blank">
+      HaatStack — multi-seller storefronts <span>↗</span>
+</a>
+<a href="#contact">Get in touch <span>→</span></a>
+</div>
+<div class="stage-foot">
+<span>Guwahati · Assam</span>
+<span class="track"><i></i></span>
+<span>2026</span>
+</div>
+</div></div><main class="wrap" id="main">
+<section aria-label="Selected projects" id="work">
+<section aria-labelledby="signal-title" class="signal-lab">
+<div class="signal-head"><div><div class="eyebrow">Follow the signal / An interactive workbench</div><h2>Three systems.<br/>See what makes them work.</h2></div><p>Pick a project. Change an input. Explore the idea before reading the full story.</p></div>
+<div class="signal-routes"><svg aria-hidden="true" preserveaspectratio="none" viewbox="0 0 1000 150"><path d="M500 0 C500 35 165 15 165 75 M500 0 L500 75 M500 0 C500 35 835 15 835 75"></path><path class="pulse" d="M500 0 C500 35 165 15 165 75 M500 0 L500 75 M500 0 C500 35 835 15 835 75"></path></svg><div aria-label="Choose a project demo" class="signal-tabs" role="tablist">
+<button aria-controls="panel-farm" aria-selected="true" class="signal-tab" id="tab-farm" role="tab" tabindex="0"><small>01 / THE DECISION</small><strong>KrishiMitra</strong><span>Price → cost → return</span></button>
+<button aria-controls="panel-flood" aria-selected="false" class="signal-tab" id="tab-flood" role="tab" tabindex="-1"><small>02 / THE WARNING</small><strong>JalNetra</strong><span>Signal → delay → action</span></button>
+<button aria-controls="panel-evidence" aria-selected="false" class="signal-tab" id="tab-evidence" role="tab" tabindex="-1"><small>03 / THE EVIDENCE</small><strong>DeepTrace</strong><span>Clue → context → limits</span></button>
+</div></div>
+<div class="signal-body">
+<section aria-labelledby="tab-farm" class="signal-panel" id="panel-farm" role="tabpanel" tabindex="0"><div class="lab-intro"><div><h3>A better price. But a longer trip.</h3><p>Move the sliders to see why a market quote alone does not tell the whole story.</p></div><span class="demo-label">ILLUSTRATIVE CALCULATOR</span></div>
+<div class="lab-grid"><div class="lab-controls">
+<div class="lab-control"><label for="lab-price">Market price <output for="lab-price" id="price-label">₹2,200 / qtl</output></label><input id="lab-price" max="4000" min="1000" step="50" type="range" value="2200"/></div>
+<div class="lab-control"><label for="lab-distance">Trip distance <output for="lab-distance" id="distance-label">30 km</output></label><input id="lab-distance" max="100" min="5" step="5" type="range" value="30"/></div>
+<div class="lab-control"><label for="lab-quantity">Harvest quantity <output for="lab-quantity" id="quantity-label">10 qtl</output></label><input id="lab-quantity" max="30" min="1" type="range" value="10"/></div>
+</div><div class="lab-result"><span class="result-kicker">AFTER ILLUSTRATIVE TRANSPORT COST</span><output aria-label="Estimated return" class="result-value" id="return-value">₹21,000</output><div class="result-equation" id="return-equation">₹22,000 gross − ₹1,000 transport</div><p>Assumption: ₹250 base + ₹25 × trip distance. Other costs are excluded. This mini-demo is not the production recommendation engine.</p></div></div>
+<div class="lab-bottom"><p>Example inputs only. No live prices, weather or farm data are used here. This is not a selling recommendation.</p><a class="btn" data-case-open="krishimitra" href="/work/krishimitra.html">Inside KrishiMitra ↗</a></div></section>
+<section aria-labelledby="tab-flood" class="signal-panel" hidden="" id="panel-flood" role="tabpanel" tabindex="0"><div class="lab-intro"><div><h3>A forecast is not the time left to act.</h3><p>Increase the delays and watch a three-hour warning window shrink.</p></div><span class="demo-label">SCENARIO / NOT AN ALERT</span></div><div class="lab-grid"><div class="lab-controls">
+<div class="lab-control"><label for="lab-data-delay">Data arrives late <output for="lab-data-delay" id="data-label">20 min</output></label><input id="lab-data-delay" max="90" min="0" step="5" type="range" value="20"/></div>
+<div class="lab-control"><label for="lab-delivery-delay">Message delivery delay <output for="lab-delivery-delay" id="delivery-label">10 min</output></label><input id="lab-delivery-delay" max="60" min="0" step="5" type="range" value="10"/></div><p style="font-size:12px;color:var(--muted)">Fixed scenario horizon: 180 minutes.<br/>Only these two delays are modelled.</p>
+</div><div class="lab-result"><span class="result-kicker">ILLUSTRATIVE USABLE LEAD TIME</span><output aria-label="Usable lead time" class="result-value" id="lead-value">150 min</output><div class="result-equation" id="lead-equation">180 min horizon − 20 min data lag − 10 min delivery</div><div aria-hidden="true" class="time-track"><span class="time-data" id="time-data"></span><span class="time-delivery" id="time-delivery"></span><span class="time-usable" id="time-usable"></span></div><div class="time-legend"><span style="--swatch:#bd8b6b">Data lag</span><span style="--swatch:#d5ad83">Delivery</span><span style="--swatch:#6c7e58">Time to act</span></div></div></div><div class="lab-bottom"><p>Illustrates a calculation, not a flood forecast. No sensors or public warning systems are connected.</p><a class="btn" data-case-open="jalnetra" href="/work/jalnetra.html">Inside JalNetra ↗</a></div></section>
+<section aria-labelledby="tab-evidence" class="signal-panel" hidden="" id="panel-evidence" role="tabpanel" tabindex="0"><div class="lab-intro"><div><h3>Don’t stop at the verdict.</h3><p>Explore three kinds of evidence—and why none should be treated as proof on its own.</p></div><span class="demo-label">EXPLAINER / NO MEDIA ANALYSIS</span></div><div class="lab-grid"><div aria-label="Evidence streams" class="stream-buttons" role="group">
+<button aria-pressed="true" class="stream-button" data-stream="spatial">Spatial traces <span>IMAGE PLANE ↗</span></button><button aria-pressed="false" class="stream-button" data-stream="frequency">Frequency patterns <span>SPECTRUM ↗</span></button><button aria-pressed="false" class="stream-button" data-stream="temporal">Changes over time <span>FRAME TO FRAME ↗</span></button>
+</div><div class="lab-result"><div aria-hidden="true" class="evidence-visual"><i style="--h:30px"></i><i style="--h:48px"></i><i style="--h:12px"></i><i style="--h:30px"></i><i style="--h:48px"></i><i style="--h:12px"></i><i style="--h:30px"></i><i style="--h:48px"></i><i style="--h:12px"></i><i style="--h:30px"></i><i style="--h:48px"></i><i style="--h:12px"></i><i style="--h:30px"></i><i style="--h:48px"></i><i style="--h:12px"></i><i style="--h:30px"></i><i style="--h:48px"></i><i style="--h:12px"></i><i style="--h:30px"></i><i style="--h:48px"></i><i style="--h:12px"></i><i style="--h:30px"></i><i style="--h:48px"></i><i style="--h:12px"></i><i style="--h:30px"></i><i style="--h:48px"></i><i style="--h:12px"></i></div><div aria-atomic="true" aria-live="polite"><h4 id="evidence-title">Spatial traces</h4><p id="evidence-description">Looks for image-plane irregularities around a face, such as blending seams and sharpness changes. Lighting, editing and compression can also affect these measurements.</p><p id="evidence-limitation" style="margin-top:14px;font-weight:600">A visible artifact is a clue, not proof of manipulation.</p></div></div></div><div class="lab-bottom"><p>Decorative bars, not measured signals. No fabricated probability or “real/fake” result is generated.</p><a class="btn" data-case-open="deeptrace" href="/work/deeptrace.html">Inside DeepTrace ↗</a></div></section>
+</div><div class="signal-foot"><span>SMALL INTERACTIONS. REAL QUESTIONS. NO FAKE LIVE DATA.</span><span>Choose a station ↑</span></div>
+<noscript>Interactive controls require JavaScript. All three project case studies remain available through their links.</noscript></section><div class="section-top">
+<span class="eyebrow">Selected work / 01—04</span><span>Four projects. The thinking behind each.</span>
+</div>
+<article class="project">
+<div class="project-copy">
+<div class="project-no">01 / Agriculture · Web app</div>
+<h2>KrishiMitra</h2>
+<h3>Is the trip to market worth it?</h3>
+<p>
+              A crop-price decision tool that compares reported mandi prices
+              with transport costs. Built around one practical question: sell
+              now, or wait?
+            </p>
+<div class="tags">
+<span>JavaScript</span><span>Cloudflare Workers</span><span>Firebase</span><span>AGMARKNET</span>
+</div>
+<div class="project-links">
+<a class="btn" data-case-open="krishimitra" href="/work/krishimitra.html">Read case study <span>↗</span></a><a class="textlink" href="https://raspy-dust-3258.nabanbora973.workers.dev/" rel="noopener noreferrer" target="_blank">Try the app ↗</a>
+</div>
+</div>
+<figure class="project-visual">
+<a aria-label="View full KrishiMitra screenshot" href="/assets/krishimitra.jpg"><div class="screen-frame">
+<div aria-hidden="true" class="screen-bar">
+<i></i><i></i><i></i><span>raspy-dust-3258.nabanbora973.workers.dev</span>
+</div>
+<img alt="Actual browser capture of the guest interface. Demo banner and loading state are visible; this is not a live-price result." height="1000" loading="lazy" src="/assets/krishimitra.jpg" width="1440"/></div></a>
+<figcaption>
+              Actual browser capture of the guest interface. Demo banner and
+              loading state are visible; this is not a live-price result.
+            </figcaption>
+</figure>
+</article>
+<article class="project reverse">
+<div class="project-copy">
+<div class="project-no">
+              02 / Flood warning · Research prototype
+            </div>
+<h2>JalNetra</h2>
+<h3>A warning only helps if it reaches someone.</h3>
+<p>
+              An Assam-focused flood-warning prototype exploring the gap between
+              a model prediction and a warning people can act on.
+            </p>
+<div class="tags">
+<span>JavaScript</span><span>SVG</span><span>PWA</span><span>Cloudflare Pages</span>
+</div>
+<div class="project-links">
+<a class="btn" data-case-open="jalnetra" href="/work/jalnetra.html">Read case study <span>↗</span></a><a class="textlink" href="https://naban-borah123.pages.dev/" rel="noopener noreferrer" target="_blank">Try the app ↗</a>
+</div>
+</div>
+<figure class="project-visual">
+<a aria-label="View full JalNetra screenshot" href="/assets/jalnetra.jpg"><div class="screen-frame">
+<div aria-hidden="true" class="screen-bar">
+<i></i><i></i><i></i><span>naban-borah123.pages.dev</span>
+</div>
+<img alt="Actual browser capture. The dashboard labels its sensor-to-siren drill as a simulation / test drill." height="1000" loading="lazy" src="/assets/jalnetra.jpg" width="1440"/></div></a>
+<figcaption>
+              Actual browser capture. The dashboard labels its sensor-to-siren
+              drill as a simulation / test drill.
+            </figcaption>
+</figure>
+</article>
+<article class="project">
+<div class="project-copy">
+<div class="project-no">
+              03 / Media analysis · Research prototype
+            </div>
+<h2>DeepTrace</h2>
+<h3>What led to this deepfake verdict?</h3>
+<p>
+              A face-swap analysis prototype that presents spatial, frequency
+              and temporal signals alongside its result—not just a verdict
+              badge.
+            </p>
+<div class="tags">
+<span>Python</span><span>FastAPI</span><span>OpenCV</span><span>NumPy / SciPy</span>
+</div>
+<div class="project-links">
+<a class="btn" data-case-open="deeptrace" href="/work/deeptrace.html">Read case study <span>↗</span></a><a class="textlink" href="https://deeptrace-gc0j.onrender.com/" rel="noopener noreferrer" target="_blank">Try the app ↗</a>
+</div>
+</div>
+<figure class="project-visual">
+<a aria-label="View full DeepTrace screenshot" href="/assets/deeptrace.jpg"><div class="screen-frame">
+<div aria-hidden="true" class="screen-bar">
+<i></i><i></i><i></i><span>deeptrace-gc0j.onrender.com</span>
+</div>
+<img alt="Actual browser capture of the analysis workspace. No uploaded media or fabricated analysis result is shown." height="1000" loading="lazy" src="/assets/deeptrace.jpg" width="1440"/></div></a>
+<figcaption>
+              Actual browser capture of the analysis workspace. No uploaded
+              media or fabricated analysis result is shown.
+            </figcaption>
+</figure>
+</article>
+<article class="project reverse">
+<div class="project-copy">
+<div class="project-no">
+              04 / Commerce · Full-stack platform
+            </div>
+<h2>HaatStack</h2>
+<h3>What if every seller could own the checkout?</h3>
+<p>
+  An invite-only multi-seller commerce platform for independent sellers.
+  Features include product catalogs, variant pricing, time-limited
+  inventory reservations, regional shipping rules and invoicing.
+  Direct UPI payments use buyer-submitted UTR details and seller-confirmed
+  verification, with optional Razorpay integration.
+  Hosted on Cloudflare; free-tier usage limits apply.
+</p>
+<div class="tags">
+<span>React</span><span>TypeScript</span><span>Hono</span><span>Cloudflare Workers</span><span>D1 (SQLite)</span><span>PWA</span>
+</div>
+<div class="project-links">
+<a class="btn" href="/work/haatstack.html">Read case study <span>↗</span></a>
+  <a class="btn" href="https://haatstack.pages.dev" rel="noopener noreferrer" target="_blank">Try the platform <span>↗</span></a><a class="textlink" href="https://haatstack.nabanbora973.workers.dev/api/health" rel="noopener noreferrer" target="_blank">Live API ↗</a>
+</div>
+</div>
+<figure class="project-visual">
+<a aria-label="View full HaatStack screenshot" href="/assets/haatstack.jpg"><div class="screen-frame">
+<div aria-hidden="true" class="screen-bar">
+<i></i><i></i><i></i><span>haatstack.pages.dev</span>
+</div>
+<img alt="Actual browser capture of a live reference storefront on the platform, with UPI checkout and stock locking." height="1000" loading="lazy" src="/assets/haatstack.jpg" width="1440"/></div></a>
+<figcaption>
+  HaatStack interface preview. This screenshot does not establish
+  customer adoption, completed payments or production reliability.
+</figcaption>
+</figure>
+</article>
+
+</section>
+<section aria-labelledby="achievements-title" class="achievements" id="achievements"><div class="achievement-heading"><div><div class="eyebrow">Hackathons &amp; milestones</div><h2 id="achievements-title">Built for the challenge.<br/><em>Kept building after.</em></h2></div><p>From a college internal round to a finalist finish—two milestones in my first year.</p></div><div class="achievement-grid"><article class="achievement-card achievement-featured"><div class="achievement-top"><span class="achievement-event">SPECTRONA 2026</span><span aria-hidden="true" class="achievement-symbol">✳</span></div><div class="achievement-rank">Top <strong>8</strong></div><div class="achievement-label">FINALIST · NFSU GUWAHATI</div><h3>A hackathon project that didn’t end at the event.</h3><p>I built KrishiMitra around a farmer’s sell-or-wait decision. After reaching the Top 8 final, I continued developing the app—working on the data feeds, interface, sign-in and deployment.</p><div class="achievement-footer"><span>Project / KrishiMitra</span><a data-case-open="krishimitra" href="/work/krishimitra.html">Explore the project ↗</a></div></article><article class="achievement-card"><div class="achievement-top"><span class="achievement-event">SMART INDIA HACKATHON 2026</span><span aria-hidden="true" class="achievement-symbol">↗</span></div><div class="achievement-round">College<br/><strong>internal round.</strong></div><div class="achievement-label">TEAM LAZY SLOTHS · ROYAL GLOBAL UNIVERSITY</div><h3>Exploring the journey from a flood signal to a warning.</h3><p>Worked with Team Lazy Sloths on a flash-flood early-warning prototype for hilly regions, under problem statement SIH26192. The prototype explored warning logic and modelled feeds—not a live sensor deployment.</p><div class="achievement-footer"><span>Participation / College level</span><span>PS · SIH26192</span></div></article></div></section><section class="about" id="about">
+<div>
+<div class="eyebrow">A little about me</div>
+<h2>Building is the start.<br/>Testing is<br/>the work.</h2>
+</div>
+<div>
+<p>
+            I’m studying
+            <strong>B.Tech in Computer Science at Royal Global University</strong>
+            in Guwahati, batch 2026–2030. My projects explore agriculture,
+            flood-warning workflows, media analysis and independent seller commerce.
+          </p>
+<p>
+            I work across interfaces, API integration and deployment. I’m still
+            early in my degree, so I try to be specific about what a project
+            does, what I tested and what I haven’t proved yet.
+          </p>
+<p>
+            For freelance work, I’m interested in responsive websites, interface
+            fixes and small web integrations with a clear scope.
+          </p>
+<div class="notes">
+<div>
+<h3>How I work</h3>
+<p>
+                Define a small flow, build it, test it, then revise it when real
+                feedback disagrees.
+              </p>
+</div>
+<div>
+<h3>What I’m looking for</h3>
+<p>An internship or a small web project where I can contribute, get feedback and improve the next version.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<section class="contact" id="contact">
+<div class="wrap">
+<div>
+<div class="eyebrow">Have a small project in mind?</div>
+<h2>Let’s talk about it.</h2>
+<p>Open to internships and scoped freelance web projects.</p>
+</div>
+<a class="contact-email" href="mailto:nabanbora973@gmail.com">nabanbora973@gmail.com ↗</a>
+</div>
+</section>
+<footer>
+<div class="wrap">
+<span>© 2026 Naban Borah · Guwahati, Assam</span>
+<div class="footer-links">
+<a href="https://github.com/nabanbora973-hash" rel="noopener noreferrer" target="_blank">GitHub ↗</a><a href="/resume.html">Résumé</a><a href="#top">Back to top ↑</a>
+</div>
+</div>
+</footer>
+<script src="/assets/original-wave.js"></script><script defer="" src="/assets/workbench.js"></script><dialog aria-label="Project case study" class="case-dialog" id="case-dialog"><div class="dialog-bar"><span data-dialog-project="">PROJECT / CASE STUDY</span><div class="dialog-actions"><a data-full-page="" href="#">Open full page ↗</a><button class="dialog-close" type="button">Close ✕</button></div></div><div class="dialog-content"></div></dialog><template id="template-krishimitra"><main class="wrap">
+<section class="case-hero">
+<a class="back" href="/#work">← Back to selected work</a>
+<div class="eyebrow">Case study 01 / Agriculture · Web app</div>
+<h1>KrishiMitra<span class="serif">.</span></h1>
+<p class="lead">
+          A high market price is not always a better deal once transport costs
+          are included.
+        </p>
+<a class="btn" href="https://raspy-dust-3258.nabanbora973.workers.dev/" rel="noopener noreferrer" target="_blank">Open the app <span>↗</span></a>
+<dl class="case-meta">
+<div>
+<dt>My work</dt>
+<dd>Interface, data integration, deployment and ongoing fixes</dd>
+</div>
+<div>
+<dt>Built with</dt>
+<dd>JavaScript · Cloudflare Workers · Firebase · AGMARKNET</dd>
+</div>
+<div>
+<dt>Current status</dt>
+<dd>Student prototype; live feeds depend on availability</dd>
+</div>
+</dl>
+</section>
+<figure class="case-shot">
+<a aria-label="View full KrishiMitra screenshot" href="/assets/krishimitra.jpg"><div class="screen-frame">
+<div aria-hidden="true" class="screen-bar">
+<i></i><i></i><i></i><span>raspy-dust-3258.nabanbora973.workers.dev</span>
+</div>
+<img alt="Actual browser capture of the guest interface. Demo banner and loading state are visible; this is not a live-price result." height="1000" loading="eager" src="/assets/krishimitra.jpg" width="1440"/></div></a>
+<figcaption>
+          Actual browser capture of the guest interface. Demo banner and loading
+          state are visible; this is not a live-price result.
+        </figcaption>
+</figure>
+<div class="case-body">
+<section class="case-section">
+<h2><span>01</span>The problem</h2>
+<div>
+<p>
+              A farmer may have several markets nearby, each quoting a different
+              price. Comparing those prices alone misses the cost of getting a
+              harvest there.
+            </p>
+<p>
+              I wanted to put the price, journey cost and reporting date
+              together, rather than leave someone to calculate the difference
+              across separate screens.
+            </p>
+</div>
+</section>
+<section class="case-section">
+<h2><span>02</span>What I built</h2>
+<div>
+<p>
+              The app combines government mandi-price data, farm inputs and
+              transport assumptions to estimate what a sale could return.
+              Weather and harvest timing add context. Farmers can start without
+              creating an account; signing in adds cloud-backed features.
+            </p>
+<div class="flow">
+<span>Reported prices</span><b>→</b><span>Farm + transport inputs</span><b>→</b><span>Estimated net return</span>
+</div>
+<p>
+              JavaScript handles the interface and calculations. Cloudflare
+              hosts the app and feed relays. Firebase supports accounts and
+              cloud records.
+            </p>
+</div>
+</section>
+<section class="case-section">
+<h2><span>03</span>A bug worth explaining</h2>
+<div>
+<h3>Google sign-in did not always leave the login screen.</h3>
+<p>
+              The auth-state wrapper accepted only its first result. If that
+              result was signed out, it could ignore a successful sign-in later
+              in the same session.
+            </p>
+<p>
+              I changed the listener to keep receiving state updates, added a
+              bounded wait around Google sign-in, and made the button recover
+              with a useful message instead of staying on “Opening Google…”.
+            </p>
+<p>
+              Mocked tests cover the signed-out → signed-in transition and
+              stalled requests. A successful test is not proof that every
+              browser’s popup or storage settings will allow the flow.
+            </p>
+</div>
+</section>
+<section class="case-section">
+<h2><span>04</span>A decision I changed</h2>
+<div>
+<p>
+              I tried an interactive 3D farm as part of the interface. It added
+              visual interest, but glitches were reported. The stable build
+              returned to the simpler interface instead of keeping an effect
+              that got in the way.
+            </p>
+<p>
+              The same principle applies to smaller details: dark reason text on
+              a dark recommendation card was hard to read. The fix was contrast
+              and spacing, not another animation.
+            </p>
+</div>
+</section>
+<section class="case-section">
+<h2><span>05</span>What still needs care</h2>
+<div>
+<ul>
+<li>
+                Reported prices can be delayed. A reporting date is more useful
+                than an unsupported “live” label.
+              </li>
+<li>
+                Recommendations depend on user inputs and transport assumptions;
+                they are not guaranteed selling prices.
+              </li>
+<li>
+                Offline behaviour, Google sign-in and cached updates need
+                testing on real devices.
+              </li>
+<li>
+                Ownership and quota rules have targeted emulator tests, but the
+                app has not had an independent security audit.
+              </li>
+</ul>
+<div class="callout">
+<p>
+                This is a student prototype, not a replacement for confirming a
+                price with a market. I’m not claiming verified farmer adoption,
+                a fixed load time or a market-coverage count here.
+              </p>
+</div>
+</div>
+</section>
+<div class="case-end">
+<a class="textlink" href="/#work">← All projects</a><a class="btn" href="/work/jalnetra.html">Next: JalNetra <span>→</span></a>
+</div>
+</div>
+</main></template><template id="template-jalnetra"><main class="wrap">
+<section class="case-hero">
+<a class="back" href="/#work">← Back to selected work</a>
+<div class="eyebrow">
+          Case study 02 / Flood warning · Research prototype
+        </div>
+<h1>JalNetra<span class="serif">.</span></h1>
+<p class="lead">
+          A forecast horizon is not the same thing as usable time to act.
+        </p>
+<a class="btn" href="https://naban-borah123.pages.dev/" rel="noopener noreferrer" target="_blank">Open the app <span>↗</span></a>
+<dl class="case-meta">
+<div>
+<dt>My work</dt>
+<dd>
+              Dashboard, warning-flow exploration and prototype deployment
+            </dd>
+</div>
+<div>
+<dt>Built with</dt>
+<dd>JavaScript · SVG · PWA · Cloudflare Pages</dd>
+</div>
+<div>
+<dt>Current status</dt>
+<dd>Research prototype; not an operational warning service</dd>
+</div>
+</dl>
+</section>
+<figure class="case-shot">
+<a aria-label="View full JalNetra screenshot" href="/assets/jalnetra.jpg"><div class="screen-frame">
+<div aria-hidden="true" class="screen-bar">
+<i></i><i></i><i></i><span>naban-borah123.pages.dev</span>
+</div>
+<img alt="Actual browser capture. The dashboard labels its sensor-to-siren drill as a simulation / test drill." height="1000" loading="eager" src="/assets/jalnetra.jpg" width="1440"/></div></a>
+<figcaption>
+          Actual browser capture. The dashboard labels its sensor-to-siren drill
+          as a simulation / test drill.
+        </figcaption>
+</figure>
+<div class="case-body">
+<section class="case-section">
+<h2><span>01</span>The problem</h2>
+<div>
+<p>
+              A flood-warning system needs more than a model output. Data
+              arrives late, messages take time to travel, and the person
+              receiving a warning still needs to understand what to do.
+            </p>
+<p>
+              JalNetra explores that whole chain for Assam, from upstream
+              signals to a local warning message.
+            </p>
+</div>
+</section>
+<section class="case-section">
+<h2><span>02</span>What I built</h2>
+<div>
+<p>
+              The prototype includes a sensor-grid drill, a rainfall nowcast
+              workspace, a lead-time calculator and a last-mile message
+              composer. The interface separates simulation from real-world
+              operation.
+            </p>
+<div class="flow">
+<span>Embedded / simulated inputs</span><b>→</b><span>Warning scenario</span><b>→</b><span>Delivery plan</span>
+</div>
+<p>
+              JavaScript and SVG keep the dashboard inspectable in the browser.
+              The app is deployed on Cloudflare Pages as a research prototype.
+            </p>
+</div>
+</section>
+<section class="case-section">
+<h2><span>03</span>The design decision</h2>
+<div>
+<h3>Show effective lead time, not just forecast lead time.</h3>
+<p>
+              The lead-time view subtracts data and delivery delays from the
+              available horizon. It makes a trade-off visible: a longer
+              prediction is not helpful if the information takes too long to
+              reach the recipient.
+            </p>
+<p>
+              The last-mile view explores how a warning might become an SMS, a
+              panchayat notice or a siren script, with language options for the
+              intended audience.
+            </p>
+</div>
+</section>
+<section class="case-section">
+<h2><span>04</span>How to read the demo</h2>
+<div>
+<p>
+              The on-screen sensor drill is a way to explore a scenario. Its
+              districts, timestamps and alerts should not be mistaken for a
+              connected physical sensor network.
+            </p>
+<p>
+              A useful review asks whether the assumptions and handoffs are
+              clear, not whether a simulated warning proves real-world
+              predictive accuracy.
+            </p>
+</div>
+</section>
+<section class="case-section">
+<h2><span>05</span>What it cannot claim</h2>
+<div>
+<ul>
+<li>
+                No operational sensor network, public SMS gateway or siren
+                deployment is established by this demo.
+              </li>
+<li>
+                Modelled lead time is a scenario result, not a verified
+                evacuation outcome.
+              </li>
+<li>
+                A real deployment would need validated data, field trials,
+                delivery acknowledgements and coordination with authorities.
+              </li>
+</ul>
+<div class="callout">
+<p>
+                Do not use JalNetra as an emergency alert service. Follow
+                official warnings and local authorities.
+              </p>
+</div>
+</div>
+</section>
+<div class="case-end">
+<a class="textlink" href="/#work">← All projects</a><a class="btn" href="/work/deeptrace.html">Next: DeepTrace <span>→</span></a>
+</div>
+</div>
+</main></template><template id="template-deeptrace"><main class="wrap">
+<section class="case-hero">
+<a class="back" href="/#work">← Back to selected work</a>
+<div class="eyebrow">
+          Case study 03 / Media analysis · Research prototype
+        </div>
+<h1>DeepTrace<span class="serif">.</span></h1>
+<p class="lead">
+          A result is more useful when the person reviewing it can inspect the
+          evidence and its limits.
+        </p>
+<a class="btn" href="https://deeptrace-gc0j.onrender.com/" rel="noopener noreferrer" target="_blank">Open the app <span>↗</span></a>
+<dl class="case-meta">
+<div>
+<dt>My work</dt>
+<dd>Analysis pipeline, evidence presentation and deployment</dd>
+</div>
+<div>
+<dt>Built with</dt>
+<dd>Python · FastAPI · OpenCV · NumPy / SciPy</dd>
+</div>
+<div>
+<dt>Current status</dt>
+<dd>Experimental; small synthetic calibration corpus</dd>
+</div>
+</dl>
+</section>
+<figure class="case-shot">
+<a aria-label="View full DeepTrace screenshot" href="/assets/deeptrace.jpg"><div class="screen-frame">
+<div aria-hidden="true" class="screen-bar">
+<i></i><i></i><i></i><span>deeptrace-gc0j.onrender.com</span>
+</div>
+<img alt="Actual browser capture of the analysis workspace. No uploaded media or fabricated analysis result is shown." height="1000" loading="eager" src="/assets/deeptrace.jpg" width="1440"/></div></a>
+<figcaption>
+          Actual browser capture of the analysis workspace. No uploaded media or
+          fabricated analysis result is shown.
+        </figcaption>
+</figure>
+<div class="case-body">
+<section class="case-section">
+<h2><span>01</span>The problem</h2>
+<div>
+<p>
+              A single “real” or “fake” badge hides how a system reached its
+              answer. It can also encourage people to treat an uncertain score
+              as proof.
+            </p>
+<p>
+              DeepTrace explores a more inspectable workflow: show the measured
+              signals, how they contribute and where the evidence is weak.
+            </p>
+</div>
+</section>
+<section class="case-section">
+<h2><span>02</span>What I built</h2>
+<div>
+<p>
+              The pipeline examines spatial traces, frequency patterns and
+              temporal behaviour. FastAPI serves the analysis workflow, while
+              Python, OpenCV, NumPy and SciPy support the measurements.
+            </p>
+<div class="flow">
+<span>Image / video</span><b>→</b><span>Three signal streams</span><b>→</b><span>Weighted result + evidence</span>
+</div>
+<p>
+              The interface provides sample inputs and an evidence-oriented
+              output. This portfolio capture shows the input workspace, not an
+              invented successful detection.
+            </p>
+</div>
+</section>
+<section class="case-section">
+<h2><span>03</span>The important trade-off</h2>
+<div>
+<h3>Weak evidence should not become a strong claim.</h3>
+<p>
+              Temporal evidence depends on the clip. A short or poor-quality
+              video may not provide enough information for some measurements.
+              Reliability weighting is intended to make that limitation part of
+              the result rather than hide it.
+            </p>
+<p>
+              Showing signal contributions helps someone inspect the
+              calculation. It does not, by itself, prove that those signals
+              generalise to unseen attacks.
+            </p>
+</div>
+</section>
+<section class="case-section">
+<h2><span>04</span>What the evaluation means</h2>
+<div>
+<p>
+              Calibration uses a small synthetic corpus. A result measured on
+              that material is not a reliable estimate of performance on
+              arbitrary social-media videos or real-world deepfakes.
+            </p>
+<p>
+              I’m not using the site’s in-corpus score as a headline portfolio
+              metric. Broader evaluation on established datasets and independent
+              inputs is still needed.
+            </p>
+</div>
+</section>
+<section class="case-section">
+<h2><span>05</span>Limits and next steps</h2>
+<div>
+<ul>
+<li>
+                Treat outputs as experimental analysis, not forensic proof or a
+                basis for accusing someone.
+              </li>
+<li>
+                Compression, lighting, pose and edits can affect measured
+                signals.
+              </li>
+<li>
+                Do not upload sensitive or private media without permission.
+              </li>
+<li>
+                The free-tier server can sleep; the first visit may take time to
+                load.
+              </li>
+</ul>
+<div class="callout">
+<p>
+                The next meaningful improvement is better validation, not a more
+                confident-looking verdict.
+              </p>
+</div>
+</div>
+</section>
+<div class="case-end">
+<a class="textlink" href="/#work">← All projects</a><a class="btn" href="/work/krishimitra.html">Next: KrishiMitra <span>→</span></a>
+</div>
+</div>
+</main></template></body>
+</html>

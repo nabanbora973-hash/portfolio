@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en" id="top">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DeepTrace — Case Study · Naban Borah</title>
+    <meta
+      name="description"
+      content="A face-swap analysis prototype that presents spatial, frequency and temporal signals alongside its result—not just a verdict badge."
+    />
+    <meta name="theme-color" content="#f7f5ef" />
+    <link
+      rel="canonical"
+      href="https://naban-bora.pages.dev/work/deeptrace.html"
+    />
+    <meta property="og:title" content="DeepTrace — Case Study · Naban Borah" />
+    <meta
+      property="og:description"
+      content="A face-swap analysis prototype that presents spatial, frequency and temporal signals alongside its result—not just a verdict badge."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://naban-bora.pages.dev/work/deeptrace.html"
+    />
+    <meta
+      property="og:image"
+      content="https://naban-bora.pages.dev/assets/share.png"
+    />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="stylesheet" href="/assets/theme-peach.css"></head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main navigation">
+        <a class="brand" href="/">Naban Borah<span>.</span></a>
+        <div class="navlinks">
+          <a href="/#work">Work</a><a href="/#about">About</a
+          ><a href="/#contact">Contact ↗</a>
+        </div>
+      </nav>
+    </header>
+    <main id="main" class="wrap">
+      <section class="case-hero">
+        <a class="back" href="/#work">← Back to selected work</a>
+        <div class="eyebrow">
+          Case study 03 / Media analysis · Research prototype
+        </div>
+        <h1>DeepTrace<span class="serif">.</span></h1>
+        <p class="lead">
+          A result is more useful when the person reviewing it can inspect the
+          evidence and its limits.
+        </p>
+        <a
+          class="btn"
+          href="https://deeptrace-gc0j.onrender.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Open the app <span>↗</span></a
+        >
+        <dl class="case-meta">
+          <div>
+            <dt>My work</dt>
+            <dd>Analysis pipeline, evidence presentation and deployment</dd>
+          </div>
+          <div>
+            <dt>Built with</dt>
+            <dd>Python · FastAPI · OpenCV · NumPy / SciPy</dd>
+          </div>
+          <div>
+            <dt>Current status</dt>
+            <dd>Experimental; small synthetic calibration corpus</dd>
+          </div>
+        </dl>
+      </section>
+      <figure class="case-shot">
+        <a
+          href="/assets/deeptrace.jpg"
+          aria-label="View full DeepTrace screenshot"
+          ><div class="screen-frame">
+            <div class="screen-bar" aria-hidden="true">
+              <i></i><i></i><i></i><span>deeptrace-gc0j.onrender.com</span>
+            </div>
+            <img
+              src="/assets/deeptrace.jpg"
+              width="1440"
+              height="1000"
+              alt="Actual browser capture of the analysis workspace. No uploaded media or fabricated analysis result is shown."
+              loading="eager"
+            /></div
+        ></a>
+        <figcaption>
+          Actual browser capture of the analysis workspace. No uploaded media or
+          fabricated analysis result is shown.
+        </figcaption>
+      </figure>
+      <div class="case-body">
+        <section class="case-section">
+          <h2><span>01</span>The problem</h2>
+          <div>
+            <p>
+              A single “real” or “fake” badge hides how a system reached its
+              answer. It can also encourage people to treat an uncertain score
+              as proof.
+            </p>
+            <p>
+              DeepTrace explores a more inspectable workflow: show the measured
+              signals, how they contribute and where the evidence is weak.
+            </p>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2><span>02</span>What I built</h2>
+          <div>
+            <p>
+              The pipeline examines spatial traces, frequency patterns and
+              temporal behaviour. FastAPI serves the analysis workflow, while
+              Python, OpenCV, NumPy and SciPy support the measurements.
+            </p>
+            <div class="flow">
+              <span>Image / video</span><b>→</b><span>Three signal streams</span
+              ><b>→</b><span>Weighted result + evidence</span>
+            </div>
+            <p>
+              The interface provides sample inputs and an evidence-oriented
+              output. This portfolio capture shows the input workspace, not an
+              invented successful detection.
+            </p>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2><span>03</span>The important trade-off</h2>
+          <div>
+            <h3>Weak evidence should not become a strong claim.</h3>
+            <p>
+              Temporal evidence depends on the clip. A short or poor-quality
+              video may not provide enough information for some measurements.
+              Reliability weighting is intended to make that limitation part of
+              the result rather than hide it.
+            </p>
+            <p>
+              Showing signal contributions helps someone inspect the
+              calculation. It does not, by itself, prove that those signals
+              generalise to unseen attacks.
+            </p>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2><span>04</span>What the evaluation means</h2>
+          <div>
+            <p>
+              Calibration uses a small synthetic corpus. A result measured on
+              that material is not a reliable estimate of performance on
+              arbitrary social-media videos or real-world deepfakes.
+            </p>
+            <p>
+              I’m not using the site’s in-corpus score as a headline portfolio
+              metric. Broader evaluation on established datasets and independent
+              inputs is still needed.
+            </p>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2><span>05</span>Limits and next steps</h2>
+          <div>
+            <ul>
+              <li>
+                Treat outputs as experimental analysis, not forensic proof or a
+                basis for accusing someone.
+              </li>
+              <li>
+                Compression, lighting, pose and edits can affect measured
+                signals.
+              </li>
+              <li>
+                Do not upload sensitive or private media without permission.
+              </li>
+              <li>
+                The free-tier server can sleep; the first visit may take time to
+                load.
+              </li>
+            </ul>
+            <div class="callout">
+              <p>
+                The next meaningful improvement is better validation, not a more
+                confident-looking verdict.
+              </p>
+            </div>
+          </div>
+        </section>
+        <div class="case-end">
+          <a class="textlink" href="/#work">← All projects</a
+          ><a class="btn" href="/work/krishimitra.html"
+            >Next: KrishiMitra <span>→</span></a
+          >
+        </div>
+      </div>
+    </main>
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div>
+          <div class="eyebrow">Have a small project in mind?</div>
+          <h2>Let’s talk about it.</h2>
+          <p>Open to internships and scoped freelance web projects.</p>
+        </div>
+        <a class="contact-email" href="mailto:nabanbora973@gmail.com"
+          >nabanbora973@gmail.com ↗</a
+        >
+      </div>
+    </section>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Naban Borah · Guwahati, Assam</span>
+        <div class="footer-links">
+          <a
+            href="https://github.com/nabanbora973-hash"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub ↗</a
+          ><a href="/resume.html">Résumé</a><a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

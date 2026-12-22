@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en" id="top">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>KrishiMitra — Case Study · Naban Borah</title>
+    <meta
+      name="description"
+      content="A crop-price decision tool that compares reported mandi prices with transport costs. Built around one practical question: sell now, or wait?"
+    />
+    <meta name="theme-color" content="#f7f5ef" />
+    <link
+      rel="canonical"
+      href="https://naban-bora.pages.dev/work/krishimitra.html"
+    />
+    <meta
+      property="og:title"
+      content="KrishiMitra — Case Study · Naban Borah"
+    />
+    <meta
+      property="og:description"
+      content="A crop-price decision tool that compares reported mandi prices with transport costs. Built around one practical question: sell now, or wait?"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://naban-bora.pages.dev/work/krishimitra.html"
+    />
+    <meta
+      property="og:image"
+      content="https://naban-bora.pages.dev/assets/share.png"
+    />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="stylesheet" href="/assets/theme-peach.css"></head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main navigation">
+        <a class="brand" href="/">Naban Borah<span>.</span></a>
+        <div class="navlinks">
+          <a href="/#work">Work</a><a href="/#about">About</a
+          ><a href="/#contact">Contact ↗</a>
+        </div>
+      </nav>
+    </header>
+    <main id="main" class="wrap">
+      <section class="case-hero">
+        <a class="back" href="/#work">← Back to selected work</a>
+        <div class="eyebrow">Case study 01 / Agriculture · Web app</div>
+        <h1>KrishiMitra<span class="serif">.</span></h1>
+        <p class="lead">
+          A high market price is not always a better deal once transport costs
+          are included.
+        </p>
+        <a
+          class="btn"
+          href="https://raspy-dust-3258.nabanbora973.workers.dev/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Open the app <span>↗</span></a
+        >
+        <dl class="case-meta">
+          <div>
+            <dt>My work</dt>
+            <dd>Interface, data integration, deployment and ongoing fixes</dd>
+          </div>
+          <div>
+            <dt>Built with</dt>
+            <dd>JavaScript · Cloudflare Workers · Firebase · AGMARKNET</dd>
+          </div>
+          <div>
+            <dt>Current status</dt>
+            <dd>Student prototype; live feeds depend on availability</dd>
+          </div>
+        </dl>
+      </section>
+      <figure class="case-shot">
+        <a
+          href="/assets/krishimitra.jpg"
+          aria-label="View full KrishiMitra screenshot"
+          ><div class="screen-frame">
+            <div class="screen-bar" aria-hidden="true">
+              <i></i><i></i><i></i
+              ><span>raspy-dust-3258.nabanbora973.workers.dev</span>
+            </div>
+            <img
+              src="/assets/krishimitra.jpg"
+              width="1440"
+              height="1000"
+              alt="Actual browser capture of the guest interface. Demo banner and loading state are visible; this is not a live-price result."
+              loading="eager"
+            /></div
+        ></a>
+        <figcaption>
+          Actual browser capture of the guest interface. Demo banner and loading
+          state are visible; this is not a live-price result.
+        </figcaption>
+      </figure>
+      <div class="case-body">
+        <section class="case-section">
+          <h2><span>01</span>The problem</h2>
+          <div>
+            <p>
+              A farmer may have several markets nearby, each quoting a different
+              price. Comparing those prices alone misses the cost of getting a
+              harvest there.
+            </p>
+            <p>
+              I wanted to put the price, journey cost and reporting date
+              together, rather than leave someone to calculate the difference
+              across separate screens.
+            </p>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2><span>02</span>What I built</h2>
+          <div>
+            <p>
+              The app combines government mandi-price data, farm inputs and
+              transport assumptions to estimate what a sale could return.
+              Weather and harvest timing add context. Farmers can start without
+              creating an account; signing in adds cloud-backed features.
+            </p>
+            <div class="flow">
+              <span>Reported prices</span><b>→</b
+              ><span>Farm + transport inputs</span><b>→</b
+              ><span>Estimated net return</span>
+            </div>
+            <p>
+              JavaScript handles the interface and calculations. Cloudflare
+              hosts the app and feed relays. Firebase supports accounts and
+              cloud records.
+            </p>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2><span>03</span>A bug worth explaining</h2>
+          <div>
+            <h3>Google sign-in did not always leave the login screen.</h3>
+            <p>
+              The auth-state wrapper accepted only its first result. If that
+              result was signed out, it could ignore a successful sign-in later
+              in the same session.
+            </p>
+            <p>
+              I changed the listener to keep receiving state updates, added a
+              bounded wait around Google sign-in, and made the button recover
+              with a useful message instead of staying on “Opening Google…”.
+            </p>
+            <p>
+              Mocked tests cover the signed-out → signed-in transition and
+              stalled requests. A successful test is not proof that every
+              browser’s popup or storage settings will allow the flow.
+            </p>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2><span>04</span>A decision I changed</h2>
+          <div>
+            <p>
+              I tried an interactive 3D farm as part of the interface. It added
+              visual interest, but glitches were reported. The stable build
+              returned to the simpler interface instead of keeping an effect
+              that got in the way.
+            </p>
+            <p>
+              The same principle applies to smaller details: dark reason text on
+              a dark recommendation card was hard to read. The fix was contrast
+              and spacing, not another animation.
+            </p>
+          </div>
+        </section>
+        <section class="case-section">
+          <h2><span>05</span>What still needs care</h2>
+          <div>
+            <ul>
+              <li>
+                Reported prices can be delayed. A reporting date is more useful
+                than an unsupported “live” label.
+              </li>
+              <li>
+                Recommendations depend on user inputs and transport assumptions;
+                they are not guaranteed selling prices.
+              </li>
+              <li>
+                Offline behaviour, Google sign-in and cached updates need
+                testing on real devices.
+              </li>
+              <li>
+                Ownership and quota rules have targeted emulator tests, but the
+                app has not had an independent security audit.
+              </li>
+            </ul>
+            <div class="callout">
+              <p>
+                This is a student prototype, not a replacement for confirming a
+                price with a market. I’m not claiming verified farmer adoption,
+                a fixed load time or a market-coverage count here.
+              </p>
+            </div>
+          </div>
+        </section>
+        <div class="case-end">
+          <a class="textlink" href="/#work">← All projects</a
+          ><a class="btn" href="/work/jalnetra.html"
+            >Next: JalNetra <span>→</span></a
+          >
+        </div>
+      </div>
+    </main>
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div>
+          <div class="eyebrow">Have a small project in mind?</div>
+          <h2>Let’s talk about it.</h2>
+          <p>Open to internships and scoped freelance web projects.</p>
+        </div>
+        <a class="contact-email" href="mailto:nabanbora973@gmail.com"
+          >nabanbora973@gmail.com ↗</a
+        >
+      </div>
+    </section>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Naban Borah · Guwahati, Assam</span>
+        <div class="footer-links">
+          <a
+            href="https://github.com/nabanbora973-hash"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub ↗</a
+          ><a href="/resume.html">Résumé</a><a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
